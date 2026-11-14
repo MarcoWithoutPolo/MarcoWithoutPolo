@@ -17,7 +17,6 @@ I build things that are a little too ambitious: AI tools that make different mod
 - **[Plenum](https://github.com/MarcoWithoutPolo/plenum)** 🎉 *1.0 is out!* My first open-source release: a desktop app that turns the AI coding tools you already use (Claude Code, Codex, Gemini, Copilot, Cursor…) into one team. Chat with any of them, ask them all at once, or give it a goal and let them plan, build, test and cross-review a whole project. [Download it here](https://github.com/MarcoWithoutPolo/plenum/releases/latest).
 - **[Interactive CRT portfolio](https://marcowithoutpolo.github.io/)**: my website, a retro CRT screen guided by a display companion named Polo.
 - **[simple-trainers](https://github.com/MarcoWithoutPolo/simple-trainers)**: game trainers in C++. Some are left to die; others get the attention they deserve.
-- **[burj-al-arab](https://github.com/MarcoWithoutPolo/burj-al-arab)**: a showcase page for the Burj Al Arab in plain HTML and CSS.
 
 ### 🔍 What I'm into
 
