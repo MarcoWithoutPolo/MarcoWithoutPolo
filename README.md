@@ -10,7 +10,7 @@ I build developer tools that make AI models work as a team, and low-level softwa
 
 #### AI
 
-- **[Plenum](https://github.com/MarcoWithoutPolo/plenum)**: a desktop app that turns the AI coding CLIs you already use (Claude Code, Codex, Antigravity, Copilot, Cursor and more) into one team. Give it a goal: it plans, builds in parallel, runs your tests and has a different AI review every change before anything reaches your branch. Version 1.2.0, Windows, macOS and Linux. [Download](https://github.com/MarcoWithoutPolo/plenum/releases/latest)
+- **[Plenum](https://github.com/MarcoWithoutPolo/plenum)**: a desktop app that turns the AI coding CLIs you already use (Claude Code, Codex, Antigravity, Copilot, Cursor and more) into one team. Give it a goal: it plans, builds in parallel, runs your tests and has a different AI review every change before anything reaches your branch. Version 1.3.0, Windows, macOS and Linux. [Download](https://github.com/MarcoWithoutPolo/plenum/releases/latest)
 
 #### Games
 
